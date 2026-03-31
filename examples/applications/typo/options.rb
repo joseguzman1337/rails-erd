@@ -1,1 +1,0 @@
-{ :disconnected => false, :inheritance => true }
